@@ -54,7 +54,7 @@ ZimRate API        ─┘
 
 ## Methodology
 
-Full methodology (metrics tracked, why each one, composite index formula, data-source table) was written and approved *before* any code was written — see [`methodology.md`](methodology.md) in this repo, or the same document in the project's Claude workspace. Summary:
+Full methodology (metrics tracked, why each one, composite index formula, data-source table) was written and approved *before* any code was written — see [`methodology.md`](methodology.md) in this repo. Summary:
 
 ### Metrics tracked per country
 
@@ -133,7 +133,7 @@ pytest tests/ -v
 
 ## Phase Two — African Football Transfer Economy Model
 
-**Status: data pipeline and frontend built and tested.** See `/methodology.md` in the project for the full approved methodology and the source-verification trail behind every decision below.
+**Status: data pipeline and frontend built and tested.** See [`methodology.md`](methodology.md) for the full approved methodology and the source-verification trail behind every decision below.
 
 Lives in `football/`, mirroring this repo's own architecture: `football/raw/manual/*.csv` (cited, dated) → `football/scripts/process.py` → `football/data/processed/*.json` → `football/frontend/` (reads JSON only). Same non-negotiables as phase one: no fabricated numbers, no silent failure, every manual figure sourced and dated.
 

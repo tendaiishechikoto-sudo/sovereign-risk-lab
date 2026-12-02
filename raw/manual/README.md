@@ -1,6 +1,6 @@
 # Manual data
 
-These CSVs cannot be pulled from any live API (verified during methodology research — see `/methodology.md` in the project and `README.md` at repo root). Every row carries a `source_url` and `date_retrieved` so claims are auditable.
+These CSVs cannot be pulled from any live API (verified during methodology research — see `/methodology.md` and `README.md` at repo root). Every row carries a `source_url` and `date_retrieved` so claims are auditable.
 
 - `devaluation_events.csv` — dated currency devaluation/redenomination events per country.
 - `policy_rate_decisions.csv` — a curated set of key central bank policy rate decisions, not a complete monthly series (RBZ/CBK/RBM publish these as press releases/PDFs, not a queryable API). Extending this to a full series would mean scraping each central bank's press-release archive by hand.
