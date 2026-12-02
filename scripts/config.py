@@ -3,7 +3,7 @@ Shared configuration for the sovereign-risk-lab currency & inflation risk model.
 
 Single source of truth for country codes, indicator codes, composite index
 weights, and file paths, so ingestion/processing/tests never hardcode these
-independently. See /methodology.md (project docs) and README.md for why each
+independently. See /methodology.md (repo root) and README.md for why each
 value is what it is.
 """
 

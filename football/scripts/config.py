@@ -3,7 +3,7 @@ Shared configuration for the football transfer economy model (phase two).
 
 Single source of truth for country lists, file paths, and the Football
 Export Footprint Index (FEFI) weights, so ingestion/processing/tests never
-hardcode these independently. See /methodology.md (project docs) for why
+hardcode these independently. See /methodology.md (repo root) for why
 each value is what it is, including the "Source verification findings"
 section explaining why several originally-planned components aren't here.
 """
