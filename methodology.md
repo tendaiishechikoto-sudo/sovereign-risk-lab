@@ -37,7 +37,9 @@ Weighted composite of min-max normalized (0-100, direction-adjusted so 100 = mos
 | Policy rate volatility | 10% |
 | IMF program/qualitative risk flag | 10% |
 
-Weights are a disclosed judgment call, stated as an assumption/limitation in the README, not a derived standard. Sanity check: validate the ranking against an external reference (sovereign credit ratings / EMBI-type spreads) before trusting the model.
+Weights are a disclosed judgment call, stated as an assumption/limitation in the README, not a derived standard.
+
+**Revision (2026-12-02) — FX spread scoring.** Changed from min-max to a fixed scale, because only Zimbabwe has a parallel-rate series and min-max over one value returned a flat 50 midpoint that ignored the measured premium. New rule: `score = 100 × (50 − premium%) / 50`, clipped to 0–100, anchored on the start of Reinhart's (2002) "high" premium tier (≥ 50%). Weights unchanged. Sanity check: validate the ranking against an external reference (sovereign credit ratings / EMBI-type spreads) before trusting the model.
 
 ### Data sources
 

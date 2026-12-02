@@ -21,6 +21,7 @@ from config import CSRI_WEIGHTS  # noqa: E402
 from process import (  # noqa: E402
     build_annual_panel,
     min_max_normalize_higher_is_better,
+    score_fx_spread_absolute,
     score_imf_program,
     build_latest_snapshot,
     run_sanity_checks,
@@ -253,3 +254,81 @@ def test_run_sanity_checks_silent_when_zimbabwe_is_least_stable():
     }
     warnings = run_sanity_checks(fake_snapshot)
     assert not any("REVIEW FLAG" in w for w in warnings)
+
+
+# --- FX spread: fixed scale (Reinhart 2002 tiers), not min-max -------------
+
+@pytest.mark.parametrize("premium, expected", [
+    (0.0, 100.0),                     # unified market
+    (10.0, 80.0),                     # boundary low/moderate tier: 100*(50-10)/50
+    (19.408642911296443, 61.18271417740711),  # live ZWE value, 2026-11-30 run
+    (25.0, 50.0),
+    (50.0, 0.0),                      # start of Reinhart "high" tier
+    (80.0, 0.0),                      # clipped, never negative
+    (-5.0, 100.0),                    # parallel below official: clipped, never >100
+])
+def test_score_fx_spread_absolute_matches_hand_calculation(premium, expected):
+    assert score_fx_spread_absolute(premium) == pytest.approx(expected)
+
+
+@pytest.mark.parametrize("missing", [None, float("nan")])
+def test_score_fx_spread_absolute_missing_returns_none_not_zero(missing):
+    assert score_fx_spread_absolute(missing) is None
+
+
+def test_score_fx_spread_absolute_is_monotonic():
+    # A wider premium must never score as MORE stable.
+    scores = [score_fx_spread_absolute(p) for p in range(0, 101, 5)]
+    assert all(a >= b for a, b in zip(scores, scores[1:]))
+
+
+def _three_country_fixture(zwe_fx_pct):
+    panel = pd.DataFrame([
+        {"country_iso3": "ZWE", "country_name": "Zimbabwe", "year": 2023,
+         "inflation_cpi_pct": 500.0, "inflation_volatility_cv": 2.0,
+         "reserves_months_imports": 0.5, "external_debt_gdp_pct": 40.0},
+        {"country_iso3": "KEN", "country_name": "Kenya", "year": 2023,
+         "inflation_cpi_pct": 7.5, "inflation_volatility_cv": 0.3,
+         "reserves_months_imports": 3.5, "external_debt_gdp_pct": 68.0},
+        {"country_iso3": "MWI", "country_name": "Malawi", "year": 2023,
+         "inflation_cpi_pct": 28.0, "inflation_volatility_cv": 0.5,
+         "reserves_months_imports": 1.0, "external_debt_gdp_pct": 45.0},
+    ])
+    zwe_fx = {"fx_spread_pct": zwe_fx_pct, "official_rate_usd_zwg": 27.0,
+              "parallel_rate_usd_zwg": 34.0}
+    manual = {
+        "policy_rate_decisions": pd.DataFrame(columns=["country_iso3", "policy_rate_pct"]),
+        "imf_program_status": pd.DataFrame(columns=["country_iso3", "as_of_date", "status", "program_type"]),
+    }
+    return build_latest_snapshot(panel, zwe_fx, manual)
+
+
+def test_fx_spread_uses_fixed_scale_not_midpoint():
+    # Regression: with only one country holding an fx_spread value, the old
+    # min-max path returned a flat 50 whatever the premium. Now the score
+    # must reflect the premium itself.
+    low = _three_country_fixture(5.0)["normalized_components_0_100"]["ZWE"]["fx_spread"]
+    high = _three_country_fixture(40.0)["normalized_components_0_100"]["ZWE"]["fx_spread"]
+    assert low == pytest.approx(90.0)
+    assert high == pytest.approx(20.0)
+
+
+def test_composite_matches_hand_calculation_with_fixed_fx_scale():
+    snap = _three_country_fixture(25.0)
+    n = snap["normalized_components_0_100"]["ZWE"]
+    # ZWE is worst on inflation, reserves (min-max -> 0); debt 40 is best of
+    # 40/68/45 (-> 100); fx 25% -> 50. No policy-rate or IMF rows -> excluded.
+    assert n == pytest.approx({"inflation": 0.0, "reserve_adequacy": 0.0,
+                               "external_debt": 100.0, "fx_spread": 50.0})
+    w = CSRI_WEIGHTS
+    expected = (w["inflation"] * 0 + w["reserve_adequacy"] * 0
+                + w["external_debt"] * 100 + w["fx_spread"] * 50) / (
+                w["inflation"] + w["reserve_adequacy"] + w["external_debt"] + w["fx_spread"])
+    assert snap["csri_composite_0_100"]["ZWE"] == pytest.approx(round(expected, 2))
+
+
+def test_sanity_checks_report_fx_tier_and_scale():
+    warnings = run_sanity_checks(_three_country_fixture(19.4))
+    fx_lines = [w for w in warnings if "fx_spread premium" in w]
+    assert len(fx_lines) == 1
+    assert "moderate tier" in fx_lines[0] and "not min-max" in fx_lines[0]
