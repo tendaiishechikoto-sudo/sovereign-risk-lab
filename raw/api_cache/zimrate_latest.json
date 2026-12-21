@@ -1,6 +1,6 @@
 [
   {
-    "id": 277358,
+    "id": 283692,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -11,10 +11,10 @@
     "currencyPair": "USD/AED",
     "buyRate": 3.67,
     "sellRate": 3.67,
-    "scrapedAt": "2026-12-15T01:42:53.675597"
+    "scrapedAt": "2026-12-21T15:42:45.081559"
   },
   {
-    "id": 277363,
+    "id": 283697,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -23,12 +23,12 @@
       "active": true
     },
     "currencyPair": "USD/BWP",
-    "buyRate": 14.36,
-    "sellRate": 14.36,
-    "scrapedAt": "2026-12-15T01:42:53.675625"
+    "buyRate": 14.44,
+    "sellRate": 14.44,
+    "scrapedAt": "2026-12-21T15:42:45.081569"
   },
   {
-    "id": 277357,
+    "id": 283693,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -37,12 +37,12 @@
       "active": true
     },
     "currencyPair": "USD/CNY",
-    "buyRate": 6.69,
-    "sellRate": 6.69,
-    "scrapedAt": "2026-12-15T01:42:53.675594"
+    "buyRate": 6.71,
+    "sellRate": 6.71,
+    "scrapedAt": "2026-12-21T15:42:45.08156"
   },
   {
-    "id": 277360,
+    "id": 283690,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -51,12 +51,12 @@
       "active": true
     },
     "currencyPair": "USD/EUR",
-    "buyRate": 0.927,
-    "sellRate": 0.927,
-    "scrapedAt": "2026-12-15T01:42:53.675608"
+    "buyRate": 0.936,
+    "sellRate": 0.936,
+    "scrapedAt": "2026-12-21T15:42:45.081557"
   },
   {
-    "id": 277356,
+    "id": 283694,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -65,12 +65,12 @@
       "active": true
     },
     "currencyPair": "USD/GBP",
-    "buyRate": 0.774,
-    "sellRate": 0.774,
-    "scrapedAt": "2026-12-15T01:42:53.675591"
+    "buyRate": 0.782,
+    "sellRate": 0.782,
+    "scrapedAt": "2026-12-21T15:42:45.081566"
   },
   {
-    "id": 277361,
+    "id": 283689,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -79,12 +79,12 @@
       "active": true
     },
     "currencyPair": "USD/MZN",
-    "buyRate": 63.72,
-    "sellRate": 63.72,
-    "scrapedAt": "2026-12-15T01:42:53.675616"
+    "buyRate": 63.83,
+    "sellRate": 63.83,
+    "scrapedAt": "2026-12-21T15:42:45.081523"
   },
   {
-    "id": 277364,
+    "id": 283696,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -93,12 +93,12 @@
       "active": true
     },
     "currencyPair": "USD/NAD",
-    "buyRate": 17.47,
-    "sellRate": 17.47,
-    "scrapedAt": "2026-12-15T01:42:53.675627"
+    "buyRate": 17.75,
+    "sellRate": 17.75,
+    "scrapedAt": "2026-12-21T15:42:45.081568"
   },
   {
-    "id": 277359,
+    "id": 283691,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -107,12 +107,12 @@
       "active": true
     },
     "currencyPair": "USD/ZAR",
-    "buyRate": 17.46,
-    "sellRate": 17.46,
-    "scrapedAt": "2026-12-15T01:42:53.6756"
+    "buyRate": 17.75,
+    "sellRate": 17.75,
+    "scrapedAt": "2026-12-21T15:42:45.081558"
   },
   {
-    "id": 277362,
+    "id": 283688,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -121,12 +121,12 @@
       "active": true
     },
     "currencyPair": "USD/ZMW",
-    "buyRate": 21.91,
-    "sellRate": 21.91,
-    "scrapedAt": "2026-12-15T01:42:53.675619"
+    "buyRate": 22.06,
+    "sellRate": 22.06,
+    "scrapedAt": "2026-12-21T15:42:45.081507"
   },
   {
-    "id": 277355,
+    "id": 283695,
     "source": {
       "id": 4,
       "name": "Exchange Rate API",
@@ -135,12 +135,12 @@
       "active": true
     },
     "currencyPair": "USD/ZWG",
-    "buyRate": 26.45,
-    "sellRate": 26.45,
-    "scrapedAt": "2026-12-15T01:42:53.675556"
+    "buyRate": 26.35,
+    "sellRate": 26.35,
+    "scrapedAt": "2026-12-21T15:42:45.081567"
   },
   {
-    "id": 277365,
+    "id": 283698,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -149,12 +149,12 @@
       "active": true
     },
     "currencyPair": "USD/ZiG",
-    "buyRate": 26.5227,
-    "sellRate": 26.5227,
-    "scrapedAt": "2026-12-15T01:42:53.898801"
+    "buyRate": 26.3479,
+    "sellRate": 26.3479,
+    "scrapedAt": "2026-12-21T15:42:45.644887"
   },
   {
-    "id": 277369,
+    "id": 283702,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -165,10 +165,10 @@
     "currencyPair": "USD/ZiG_Cash",
     "buyRate": 40.0,
     "sellRate": 40.0,
-    "scrapedAt": "2026-12-15T01:42:53.899312"
+    "scrapedAt": "2026-12-21T15:42:45.645129"
   },
   {
-    "id": 277368,
+    "id": 283701,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -179,10 +179,10 @@
     "currencyPair": "USD/ZiG_InformalHigh",
     "buyRate": 30.0,
     "sellRate": 30.0,
-    "scrapedAt": "2026-12-15T01:42:53.899235"
+    "scrapedAt": "2026-12-21T15:42:45.645108"
   },
   {
-    "id": 277367,
+    "id": 283700,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -193,10 +193,10 @@
     "currencyPair": "USD/ZiG_InformalLow",
     "buyRate": 33.0,
     "sellRate": 33.0,
-    "scrapedAt": "2026-12-15T01:42:53.899127"
+    "scrapedAt": "2026-12-21T15:42:45.645012"
   },
   {
-    "id": 277373,
+    "id": 283706,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -207,10 +207,10 @@
     "currencyPair": "USD/ZiG_LiquidHo",
     "buyRate": 26.5,
     "sellRate": 26.5,
-    "scrapedAt": "2026-12-15T01:42:53.900024"
+    "scrapedAt": "2026-12-21T15:42:45.645362"
   },
   {
-    "id": 277366,
+    "id": 283699,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -219,12 +219,12 @@
       "active": true
     },
     "currencyPair": "USD/ZiG_MaxBusiness",
-    "buyRate": 27.1858,
-    "sellRate": 27.1858,
-    "scrapedAt": "2026-12-15T01:42:53.898955"
+    "buyRate": 26.8749,
+    "sellRate": 26.8749,
+    "scrapedAt": "2026-12-21T15:42:45.644954"
   },
   {
-    "id": 277370,
+    "id": 283703,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -235,10 +235,10 @@
     "currencyPair": "USD/ZiG_OKSuperm",
     "buyRate": 32.0,
     "sellRate": 32.0,
-    "scrapedAt": "2026-12-15T01:42:53.899813"
+    "scrapedAt": "2026-12-21T15:42:45.645284"
   },
   {
-    "id": 277371,
+    "id": 283704,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -249,10 +249,10 @@
     "currencyPair": "USD/ZiG_PickNPay",
     "buyRate": 31.0,
     "sellRate": 31.0,
-    "scrapedAt": "2026-12-15T01:42:53.899908"
+    "scrapedAt": "2026-12-21T15:42:45.645332"
   },
   {
-    "id": 277372,
+    "id": 283705,
     "source": {
       "id": 62,
       "name": "ZimPriceCheck",
@@ -263,10 +263,10 @@
     "currencyPair": "USD/ZiG_SaiMart",
     "buyRate": 32.0,
     "sellRate": 32.0,
-    "scrapedAt": "2026-12-15T01:42:53.899965"
+    "scrapedAt": "2026-12-21T15:42:45.645347"
   },
   {
-    "id": 273719,
+    "id": 278775,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -275,12 +275,12 @@
       "active": true
     },
     "currencyPair": "AUD/ZWG",
-    "buyRate": 17.0201,
-    "sellRate": 17.8929,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 16.5143,
+    "sellRate": 17.3612,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273718,
+    "id": 278774,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -289,12 +289,12 @@
       "active": true
     },
     "currencyPair": "BWP/ZWG",
-    "buyRate": 1.8178,
-    "sellRate": 1.911,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 1.7243,
+    "sellRate": 1.8127,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273720,
+    "id": 278776,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -303,12 +303,12 @@
       "active": true
     },
     "currencyPair": "CAD/ZWG",
-    "buyRate": 18.0637,
-    "sellRate": 18.9901,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 17.8154,
+    "sellRate": 18.729,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273714,
+    "id": 278770,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -317,12 +317,12 @@
       "active": true
     },
     "currencyPair": "CHF/ZWG",
-    "buyRate": 30.3084,
-    "sellRate": 31.8626,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 29.5773,
+    "sellRate": 31.0941,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273733,
+    "id": 278789,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -331,12 +331,12 @@
       "active": true
     },
     "currencyPair": "CNH/ZWG",
-    "buyRate": 3.87,
-    "sellRate": 4.0685,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 3.8332,
+    "sellRate": 4.0298,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273732,
+    "id": 278788,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -345,12 +345,12 @@
       "active": true
     },
     "currencyPair": "CNY/ZWG",
-    "buyRate": 3.8706,
-    "sellRate": 4.0691,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 3.836,
+    "sellRate": 4.0327,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273721,
+    "id": 278777,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -359,12 +359,12 @@
       "active": true
     },
     "currencyPair": "DKK/ZWG",
-    "buyRate": 3.7599,
-    "sellRate": 3.9527,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 3.6975,
+    "sellRate": 3.8871,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273713,
+    "id": 278769,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -373,12 +373,12 @@
       "active": true
     },
     "currencyPair": "EUR/ZWG",
-    "buyRate": 28.1038,
-    "sellRate": 29.545,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 27.6422,
+    "sellRate": 29.0598,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273716,
+    "id": 278772,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -387,12 +387,12 @@
       "active": true
     },
     "currencyPair": "GBP/ZWG",
-    "buyRate": 33.6644,
-    "sellRate": 35.3908,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 32.981,
+    "sellRate": 34.6723,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273731,
+    "id": 278787,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -401,12 +401,12 @@
       "active": true
     },
     "currencyPair": "HKD/ZWG",
-    "buyRate": 3.2981,
-    "sellRate": 3.4672,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 3.2854,
+    "sellRate": 3.4538,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273722,
+    "id": 278778,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -415,12 +415,12 @@
       "active": true
     },
     "currencyPair": "INR/ZWG",
-    "buyRate": 0.2787,
-    "sellRate": 0.2929,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 0.2799,
+    "sellRate": 0.2943,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273717,
+    "id": 278773,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -429,12 +429,12 @@
       "active": true
     },
     "currencyPair": "JPY/ZWG",
-    "buyRate": 0.1604,
-    "sellRate": 0.1687,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 0.1589,
+    "sellRate": 0.167,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273726,
+    "id": 278782,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -443,12 +443,12 @@
       "active": true
     },
     "currencyPair": "KES/ZWG",
-    "buyRate": 0.1984,
-    "sellRate": 0.2086,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 0.1972,
+    "sellRate": 0.2073,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273727,
+    "id": 278783,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -457,12 +457,12 @@
       "active": true
     },
     "currencyPair": "MUR/ZWG",
-    "buyRate": 0.5565,
-    "sellRate": 0.585,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 0.5466,
+    "sellRate": 0.5747,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273728,
+    "id": 278784,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -471,12 +471,12 @@
       "active": true
     },
     "currencyPair": "MWK/ZWG",
-    "buyRate": 0.0149,
-    "sellRate": 0.0157,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 0.0148,
+    "sellRate": 0.0156,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273723,
+    "id": 278779,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -485,12 +485,12 @@
       "active": true
     },
     "currencyPair": "NOK/ZWG",
-    "buyRate": 2.6253,
-    "sellRate": 2.76,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 2.5438,
+    "sellRate": 2.6742,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273725,
+    "id": 278781,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -499,12 +499,12 @@
       "active": true
     },
     "currencyPair": "NZD/ZWG",
-    "buyRate": 14.0067,
-    "sellRate": 14.725,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 13.7516,
+    "sellRate": 14.4568,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273724,
+    "id": 278780,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -513,12 +513,12 @@
       "active": true
     },
     "currencyPair": "SEK/ZWG",
-    "buyRate": 2.4983,
-    "sellRate": 2.6264,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 2.4371,
+    "sellRate": 2.5621,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273729,
+    "id": 278785,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -527,12 +527,12 @@
       "active": true
     },
     "currencyPair": "SZL/ZWG",
-    "buyRate": 1.4855,
-    "sellRate": 1.5617,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 1.4578,
+    "sellRate": 1.5326,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273712,
+    "id": 278768,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -541,12 +541,12 @@
       "active": true
     },
     "currencyPair": "USD/ZWG",
-    "buyRate": 25.5564,
-    "sellRate": 27.4102,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 25.4713,
+    "sellRate": 27.3189,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273715,
+    "id": 278771,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -555,12 +555,12 @@
       "active": true
     },
     "currencyPair": "ZAR/ZWG",
-    "buyRate": 1.4855,
-    "sellRate": 1.5616,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 1.4571,
+    "sellRate": 1.5318,
+    "scrapedAt": "2026-12-16T10:00:00"
   },
   {
-    "id": 273730,
+    "id": 278786,
     "source": {
       "id": 105,
       "name": "Stanbic Bank",
@@ -569,8 +569,8 @@
       "active": true
     },
     "currencyPair": "ZMW/ZWG",
-    "buyRate": 1.2108,
-    "sellRate": 1.2729,
-    "scrapedAt": "2026-12-10T10:00:00"
+    "buyRate": 1.1819,
+    "sellRate": 1.2425,
+    "scrapedAt": "2026-12-16T10:00:00"
   }
 ]

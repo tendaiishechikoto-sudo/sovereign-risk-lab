@@ -126,7 +126,7 @@
     "external_debt_usd": 46313111751.7,
     "gdp_usd": 135941278878.815,
     "inflation_cpi_pct": 4.0693076061457,
-    "reserves_months_imports": 4.63154845831117,
+    "reserves_months_imports": 4.63154845831118,
     "reserves_usd": 12394288741.4978,
     "external_debt_gdp_pct": 34.06846848409148,
     "inflation_volatility_cv": 0.2834557239506044
@@ -172,11 +172,11 @@
     "country_name": "Malawi",
     "year": 2018,
     "external_debt_usd": 2265713574.3,
-    "gdp_usd": 9879220354.29186,
+    "gdp_usd": 9879220354.35118,
     "inflation_cpi_pct": 12.420178108921,
     "reserves_months_imports": 2.75955421753768,
     "reserves_usd": 766154761.931253,
-    "external_debt_gdp_pct": 22.934133393590102,
+    "external_debt_gdp_pct": 22.9341333934524,
     "inflation_volatility_cv": 0.3360272973640259
   },
   {
@@ -184,11 +184,11 @@
     "country_name": "Malawi",
     "year": 2019,
     "external_debt_usd": 2427416965.7,
-    "gdp_usd": 11051852712.6142,
+    "gdp_usd": 11051852712.6253,
     "inflation_cpi_pct": 9.37083605605669,
     "reserves_months_imports": 2.85784777016507,
     "reserves_usd": 846839844.266182,
-    "external_debt_gdp_pct": 21.963891745765217,
+    "external_debt_gdp_pct": 21.96389174574316,
     "inflation_volatility_cv": 0.38700447391616927
   },
   {
@@ -196,11 +196,11 @@
     "country_name": "Malawi",
     "year": 2020,
     "external_debt_usd": 2961709327.2,
-    "gdp_usd": 11769313597.8545,
+    "gdp_usd": 11769313597.8011,
     "inflation_cpi_pct": 8.62551469650551,
     "reserves_months_imports": 1.91482223577028,
     "reserves_usd": 594498493.623211,
-    "external_debt_gdp_pct": 25.1646733904678,
+    "external_debt_gdp_pct": 25.164673390581978,
     "inflation_volatility_cv": 0.41235970918974507
   },
   {
@@ -208,11 +208,11 @@
     "country_name": "Malawi",
     "year": 2021,
     "external_debt_usd": 3197123056.9,
-    "gdp_usd": 12378119199.0839,
+    "gdp_usd": 12378119199.04,
     "inflation_cpi_pct": 9.33014410835211,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 25.82882750989034,
+    "external_debt_gdp_pct": 25.828827509981938,
     "inflation_volatility_cv": 0.1589946025651216
   },
   {
@@ -220,11 +220,11 @@
     "country_name": "Malawi",
     "year": 2022,
     "external_debt_usd": 3340066801.7,
-    "gdp_usd": 12429059928.102,
+    "gdp_usd": 12429059928.0876,
     "inflation_cpi_pct": 20.953969729969,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 26.87304447014643,
+    "external_debt_gdp_pct": 26.87304447017756,
     "inflation_volatility_cv": 0.4233919172774196
   },
   {
@@ -232,11 +232,11 @@
     "country_name": "Malawi",
     "year": 2023,
     "external_debt_usd": 3604152682.7,
-    "gdp_usd": 13363669672.9405,
+    "gdp_usd": 13363669672.9554,
     "inflation_cpi_pct": 28.7897428247298,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 26.969782783526057,
+    "external_debt_gdp_pct": 26.969782783495983,
     "inflation_volatility_cv": 0.588566512114268
   },
   {
@@ -244,11 +244,11 @@
     "country_name": "Malawi",
     "year": 2024,
     "external_debt_usd": 3744680861.6,
-    "gdp_usd": 11311971400.3864,
+    "gdp_usd": 11314304653.4655,
     "inflation_cpi_pct": 32.1796504225025,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 33.103698100510464,
+    "external_debt_gdp_pct": 33.0968714056416,
     "inflation_volatility_cv": 0.5424907578645973
   },
   {
@@ -256,11 +256,11 @@
     "country_name": "Malawi",
     "year": 2025,
     "external_debt_usd": 4048235463.7,
-    "gdp_usd": 14918276698.303,
+    "gdp_usd": 14139877624.6877,
     "inflation_cpi_pct": 28.3702565330281,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 27.13607976020782,
+    "external_debt_gdp_pct": 28.629918667980064,
     "inflation_volatility_cv": 0.38159855874807413
   },
   {
@@ -376,11 +376,11 @@
     "country_name": "Zimbabwe",
     "year": 2024,
     "external_debt_usd": 15262918624.8,
-    "gdp_usd": 41521975830.2351,
+    "gdp_usd": 41539412071.7839,
     "inflation_cpi_pct": null,
     "reserves_months_imports": 0.519375437391082,
     "reserves_usd": 484972804.72655,
-    "external_debt_gdp_pct": 36.75865206223155,
+    "external_debt_gdp_pct": 36.743222553136484,
     "inflation_volatility_cv": 1.037717089864473
   },
   {
@@ -388,11 +388,11 @@
     "country_name": "Zimbabwe",
     "year": 2025,
     "external_debt_usd": 15989640599.2,
-    "gdp_usd": 51215643905.5886,
+    "gdp_usd": 48763723498.0328,
     "inflation_cpi_pct": null,
     "reserves_months_imports": null,
     "reserves_usd": null,
-    "external_debt_gdp_pct": 31.220227609898753,
+    "external_debt_gdp_pct": 32.79003212263938,
     "inflation_volatility_cv": 0.04285451091275942
   }
 ]
