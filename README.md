@@ -62,7 +62,7 @@ Headline inflation, inflation volatility (coefficient of variation over a traili
 
 ### Composite Currency Stability & Sovereign Risk Index (CSRI)
 
-A weighted blend of min-max-normalized sub-indicators (0–100, higher = more stable) — the same building-block approach used by established country-risk indices such as Institutional Investor Country Credit ratings:
+A weighted blend of sub-indicators scored 0–100 (higher = more stable) — the same building-block approach used by established country-risk indices such as Institutional Investor Country Credit ratings. Most components are min-max normalized across the three countries; the FX spread is the exception (see below):
 
 | Component | Weight |
 |---|---|
@@ -72,6 +72,8 @@ A weighted blend of min-max-normalized sub-indicators (0–100, higher = more st
 | External debt / GDP | 15% |
 | Policy-rate volatility | 10% |
 | IMF program / qualitative risk flag | 10% |
+
+**How the FX spread is scored.** Only Zimbabwe has a measurable parallel rate, so min-max (which ranks countries against each other) has nothing to rank against. The spread is therefore scored on a **fixed scale**: `score = 100 × (50 − premium%) / 50`, clipped to 0–100. A 0% premium (a unified market) scores 100, and 50% or more scores 0. The 50% end point is where Reinhart (2002) puts the start of the "high" parallel-premium tier (low < 10%, moderate 10–50%, high ≥ 50%; [MPRA 13194](https://mpra.ub.uni-muenchen.de/13194)). The straight line between the two end points is a disclosed judgment call. Zimbabwe's ~19% premium (moderate tier) currently scores about 61. Before this change, a single-country component fell back to a flat 50 whatever the premium, so the score did not respond to the data.
 
 **These weights are a disclosed judgment call, not a derived statistical result.** When a component can't be computed for a country (e.g. no live parallel-market rate for Kenya or Malawi — see below), it is *excluded and the remaining weights renormalized*, with the exclusion and its reason recorded in the output JSON and surfaced in the dashboard's methodology section — never silently treated as zero.
 
