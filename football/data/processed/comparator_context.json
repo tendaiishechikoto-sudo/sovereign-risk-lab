@@ -6,8 +6,8 @@
   },
   "latest_available": {
     "ZWE": {
-      "gdp_usd": 51215643905.5886,
-      "remittances_usd": null,
+      "gdp_usd": 48763723498.0328,
+      "remittances_usd": 3367900484.33068,
       "year": 2025
     },
     "KEN": {
@@ -16,7 +16,7 @@
       "year": 2025
     },
     "MWI": {
-      "gdp_usd": 14918276698.303,
+      "gdp_usd": 14139877624.6877,
       "remittances_usd": 305714489.319639,
       "year": 2025
     }
