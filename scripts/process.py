@@ -33,6 +33,7 @@ import pandas as pd
 from config import (
     COUNTRIES, PROCESSED_DIR, CSRI_WEIGHTS, INFLATION_VOLATILITY_WINDOW_YEARS,
     START_YEAR, END_YEAR,
+    FX_SPREAD_FULL_SCORE_AT_PCT, FX_SPREAD_ZERO_SCORE_AT_PCT, FX_SPREAD_SCALE_SOURCE,
 )
 from ingest_worldbank import fetch_all_worldbank_indicators
 from ingest_imf_datamapper import fetch_all_imf_indicators
@@ -108,6 +109,27 @@ def min_max_normalize_higher_is_better(values: dict[str, float]) -> dict[str, fl
     if hi == lo:
         return {k: 50.0 for k in present}
     return {k: (v - lo) / (hi - lo) * 100.0 for k, v in present.items()}
+
+
+def score_fx_spread_absolute(premium_pct: float | None) -> float | None:
+    """Scores an official-vs-parallel FX premium (%) on a fixed 0-100 scale,
+    100 = most stable. Linear between FX_SPREAD_FULL_SCORE_AT_PCT (100) and
+    FX_SPREAD_ZERO_SCORE_AT_PCT (0), clipped at both ends - see config.py for
+    the Reinhart (2002) tiers the end points come from.
+
+    Why a fixed scale instead of min-max: min-max ranks countries against each
+    other, but only Zimbabwe has a measurable parallel rate, so there is nothing
+    to rank against. A fixed scale also means the score moves when the premium
+    moves, and a 20% premium scores the same whichever countries are in the set.
+
+    Returns None for missing input so the component is excluded (and weights
+    renormalized) rather than silently scored.
+    """
+    if premium_pct is None or pd.isna(premium_pct):
+        return None
+    lo, hi = FX_SPREAD_FULL_SCORE_AT_PCT, FX_SPREAD_ZERO_SCORE_AT_PCT
+    score = (hi - premium_pct) / (hi - lo) * 100.0
+    return float(min(100.0, max(0.0, score)))
 
 
 def score_imf_program(status_row: pd.Series | None) -> float | None:
@@ -230,8 +252,8 @@ def build_latest_snapshot(
             oriented[iso3]["inflation"] = None
             exclusion_reasons[iso3]["inflation"] = "No inflation observation available."
 
-        fx = raw_components[iso3]["fx_spread_pct"]
-        oriented[iso3]["fx_spread"] = -fx if fx is not None else None
+        # fx_spread is not oriented for min-max: it is scored on a fixed
+        # scale straight from raw_components (see score_fx_spread_absolute).
 
         oriented[iso3]["reserve_adequacy"] = raw_components[iso3]["reserves_months_imports"]
 
@@ -245,11 +267,18 @@ def build_latest_snapshot(
 
     normalized: dict[str, dict[str, float]] = {c: {} for c in COUNTRIES}
     for component in CSRI_WEIGHTS:
+        if component == "fx_spread":
+            continue  # fixed-scale component, scored below - not min-max
         values = {c: oriented[c].get(component) for c in COUNTRIES}
         norm = min_max_normalize_higher_is_better(values)
         for c in COUNTRIES:
             if c in norm:
                 normalized[c][component] = norm[c]
+
+    for c in COUNTRIES:
+        fx_score = score_fx_spread_absolute(raw_components[c]["fx_spread_pct"])
+        if fx_score is not None:
+            normalized[c]["fx_spread"] = fx_score
 
     # --- Weighted composite, renormalized over components actually present
     composite: dict[str, float] = {}
@@ -273,6 +302,12 @@ def build_latest_snapshot(
         "components_used_per_country": components_used,
         "components_excluded_reasons": exclusion_reasons,
         "weights": CSRI_WEIGHTS,
+        "fx_spread_scoring": {
+            "method": "fixed scale (not min-max)",
+            "score_100_at_premium_pct": FX_SPREAD_FULL_SCORE_AT_PCT,
+            "score_0_at_premium_pct": FX_SPREAD_ZERO_SCORE_AT_PCT,
+            "source": FX_SPREAD_SCALE_SOURCE,
+        },
         "zwe_fx_detail": (
             zwe_fx_snapshot
             if zwe_fx_snapshot is not None
@@ -311,6 +346,18 @@ def run_sanity_checks(snapshot: dict[str, Any]) -> list[str]:
             warnings.append(
                 "REVIEW FLAG: Zimbabwe did not score as the least-stable country. "
                 "Check raw_components and components_used_per_country before publishing."
+            )
+
+    # .get(): sanity checks also run on partial snapshots in tests.
+    for iso3, comps in snapshot.get("raw_components", {}).items():
+        premium = comps.get("fx_spread_pct")
+        score = snapshot.get("normalized_components_0_100", {}).get(iso3, {}).get("fx_spread")
+        if premium is not None and score is not None:
+            tier = "low" if premium < 10 else "moderate" if premium < 50 else "high"
+            warnings.append(
+                f"{iso3}: fx_spread premium {premium:.2f}% ({tier} tier, Reinhart 2002) "
+                f"scored {score:.2f}/100 on the fixed {FX_SPREAD_FULL_SCORE_AT_PCT:g}-"
+                f"{FX_SPREAD_ZERO_SCORE_AT_PCT:g}% scale, not min-max."
             )
 
     for iso3, reasons in snapshot["components_excluded_reasons"].items():

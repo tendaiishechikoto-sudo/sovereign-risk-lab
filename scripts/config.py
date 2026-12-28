@@ -107,6 +107,25 @@ CSRI_WEIGHTS = {
 
 assert abs(sum(CSRI_WEIGHTS.values()) - 1.0) < 1e-9, "CSRI_WEIGHTS must sum to 1.0"
 
+# FX spread is scored on a FIXED scale, not min-max across countries.
+# Why: only Zimbabwe has a measurable parallel rate, and min-max over a single
+# value has no spread to rank against - it used to fall back to a 50 midpoint,
+# so the score ignored the premium entirely. A fixed scale makes the score
+# respond to the measured premium and stay comparable week to week.
+# Anchor: Reinhart (2002) / Reinhart & Rogoff (2004) classify parallel-market
+# premia as low (<10%), moderate (10-50%) and high (>=50%). We score linearly
+# from 0% premium (100, a unified market) down to the start of the "high" tier
+# (0), clipped at both ends. The linear shape between anchors is a disclosed
+# judgment call; the 50% end point is the published threshold.
+FX_SPREAD_FULL_SCORE_AT_PCT = 0.0
+FX_SPREAD_ZERO_SCORE_AT_PCT = 50.0
+FX_SPREAD_SCALE_SOURCE = (
+    "Reinhart (2002), 'A Modern History of Exchange Rate Arrangements: Parallel "
+    "Markets and Dual and Multiple Exchange Rates' (MPRA 13194): premium tiers "
+    "low <10%, moderate 10-50%, high >=50%."
+)
+assert FX_SPREAD_ZERO_SCORE_AT_PCT > FX_SPREAD_FULL_SCORE_AT_PCT
+
 # Rolling window (years) used for inflation volatility (coefficient of
 # variation of annual YoY inflation). See methodology.md for why this is
 # computed on the annual series rather than monthly IMF IFS/SDMX data.
